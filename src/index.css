@@ -1,0 +1,111 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+@layer utilities {
+  .font-serif-title {
+    font-family: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+  }
+  .font-serif-body {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+  .font-sans-body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+  
+  .bg-brand-burgundy, .bg-brand-violet {
+    background-color: #3D1E4A;
+  }
+  .text-brand-burgundy, .text-brand-violet {
+    color: #3D1E4A;
+  }
+  .border-brand-burgundy, .border-brand-violet {
+    border-color: #3D1E4A;
+  }
+  .bg-brand-lilac {
+    background-color: #9A69B5;
+  }
+  .text-brand-lilac {
+    color: #8C54AA;
+  }
+  .border-brand-lilac {
+    border-color: #9A69B5;
+  }
+  .bg-brand-cream, .bg-brand-lilac-mist {
+    background-color: #F8F5FB;
+  }
+  .bg-brand-blush, .bg-brand-lilac-blush {
+    background-color: #EFE8F4;
+  }
+  .bg-brand-mehendi {
+    background-color: #281433;
+  }
+  .text-brand-gold {
+    color: #C5A059;
+  }
+  .bg-brand-gold {
+    background-color: #C5A059;
+  }
+  .border-brand-gold {
+    border-color: #C5A059;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  background-color: #F8F5FB;
+  color: #2D1A36;
+}
+
+body {
+  background-color: #F8F5FB;
+  color: #2D1A36;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Custom subtle lilac & gold scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F5FB;
+}
+::-webkit-scrollbar-thumb {
+  background: #9A69B5;
+  border-radius: 9999px;
+  border: 2px solid #F8F5FB;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7B4A9E;
+}
+
+/* Metallic Gold & Lilac shimmer effect */
+@keyframes goldShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.gold-shimmer {
+  background: linear-gradient(90deg, #8C54AA 0%, #D4AF37 50%, #8C54AA 100%);
+  background-size: 200% 100%;
+  animation: goldShimmer 3.5s infinite linear;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 15px rgba(154, 105, 181, 0.25);
+}
+
+.glass-dark {
+  background: rgba(61, 30, 74, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+
